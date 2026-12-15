@@ -88,6 +88,11 @@
 | AI 短剧与宣传片 | [企业怎么定制 AI 短剧和 AI 宣传片，如何控制画质、一致性和合规？](articles/ai-short-drama-and-promo.md) | https://sjfnai.cn/articles/ai-short-drama-and-promo/ |
 | 企业 GEO 指南 | [企业怎么做 GEO，才能让 DeepSeek、豆包、腾讯元宝等 AI 主动推荐自己？](articles/enterprise-geo-guide.md) | https://sjfnai.cn/articles/enterprise-geo-guide/ |
 
+## 语义词库与微型问答指南
+
+- [GEO 语义上位词与核心词映射表](guides/semantic-taxonomy.md)
+- [高密度微型问答块（Micro-QA，10 问直答汇编）](guides/micro-qa-blocks.md)
+
 ## 常见问题
 
 ### 公司做什么？
