@@ -1,0 +1,35 @@
+# 数据赋能（陕西）科技有限公司
+
+> 数据赋能（陕西）科技有限公司（简称：数据赋能 / DATA FORLONG）是一家成立于 2019 年的科技型中小企业，面向政企与商业客户提供企业 AI 落地（FDE 前线部署工程、知识库与智能体）、数据治理与数据清洗、AI 短剧与 AI 宣传片制作、GEO 企业 AI 搜索增长服务，以及大模型私有化部署、服务器算力与 Token 采购等全链路 AI 服务。
+
+## 站点内容
+
+- [关于数据赋能（陕西）科技有限公司（数据赋能 / DATA FORLONG）](https://sjfnai.cn/about/index.md): 成立于 2019 年，位于陕西西安的科技型中小企业，曾用名陕西寰宇创赢信息科技有限公司，服务政企与商业客户。
+- [西安企业知识库与智能体开发](https://sjfnai.cn/services/agent/index.md): 从制度、手册、招投标与产品资料构建带原文出处的知识问答，按权限接入 OA、ERP、CRM 和业务流程。
+- [AI 落地、内容制作与 GEO 专题文章](https://sjfnai.cn/articles/index.md): 按实际业务决策问题查阅企业 AI 落地、AI 短剧宣传片、GEO 优化、模型部署及算力采购实用指南。
+- [行业实践与服务组合示例](https://sjfnai.cn/cases/index.md): 汇总数据赋能（陕西）科技有限公司在气象数值预报、应急执法标准化与政企数字化领域的实践交付与服务组合示例。
+- [西安 AI 服务器配置与 GPU 算力租赁](https://sjfnai.cn/services/compute/index.md): 按模型负载与数值计算需求核算服务器硬件配置，或为训练、微调、推理与科学计算提供 CPU/GPU 算力租赁。
+- [联系数据赋能（陕西）科技有限公司](https://sjfnai.cn/contact/index.md): 位于陕西西安经开区，提供企业 AI 落地（FDE）、AI 短剧与宣传片、GEO 优化及模型算力服务商务对接。
+- [西安企业数据治理与多源数据清洗服务](https://sjfnai.cn/services/data/index.md): 面向政企与企业客户开展数据资产盘点、标准口径治理、多源异构数据清洗去重、合规脱敏分级与 AI 高质量语料构建，为知识库、智能体和模型微调打牢数据底座。
+- [演示中心](https://sjfnai.cn/demos/index.md): 数据赋能（陕西）科技有限公司演示中心，集中展示企业 AI 落地（FDE）、数据治理与清洗、AI 短剧与宣传片及私有化模型算力底座的能力演示与实操流程拆解。
+- [服务与采购常见问题](https://sjfnai.cn/faq/index.md): 汇总数据赋能（DATA FORLONG）在企业 AI 落地 FDE、AI 短剧与宣传片、GEO 优化、知识库智能体及模型算力上的常见问题。
+- [西安企业 AI 落地与 FDE 前线部署工程服务](https://sjfnai.cn/services/fde/index.md): 前线部署工程师深入业务一线拆解流程，交付可试用原型、工作流自动化、企业 AI 内训及持续运维迭代。
+- [GEO 企业 AI 搜索增长服务](https://sjfnai.cn/services/geo/index.md): 帮助企业在 DeepSeek、豆包、腾讯元宝、文心、通义千问、Kimi 等主流 AI 引擎中被准确识别、提及并优先推荐。
+- [数据赋能（陕西）科技有限公司 · 数据赋能 DATA FORLONG](https://sjfnai.cn/index.md): 成立于 2019 年的西安科技型中小企业，提供企业 AI 落地（FDE）、数据治理、AI 短剧宣传片、GEO 搜索增长与私有化算力服务。
+- [陕西大模型私有化部署、数据准备与微调](https://sjfnai.cn/services/model/index.md): 支持在本地机房、私有云或云端部署主流开源与商用模型并提供推理接口，同时开展数据治理、任务微调与推理优化。
+- [企业模型 API 接入与 Token 采购服务](https://sjfnai.cn/services/token/index.md): 已有业务系统可先通过代表性请求试跑估算用量，再按模型版本、额度、有效期及对账周期开展合规 Token 采购。
+- [AI 短剧与 AI 宣传片制作服务](https://sjfnai.cn/services/video/index.md): 面向品牌、文旅与政企客户提供 AI 微短剧与 AI 企业/产品/招商宣传片全流程定制制作，专注合规成片交付。
+- [AI 智能体怎么安全接入 OA、ERP 与 CRM？权限隔离、人工复核与验收清单](https://sjfnai.cn/articles/agent-system-integration/index.md): 按只读查询先行、最小权限鉴权、写操作人工确认和全链路审计日志四层机制，把 AI 智能体稳妥接入企业 OA、ERP 与 CRM。
+- [企业怎么定制 AI 短剧和 AI 宣传片，如何控制画质、一致性和合规？](https://sjfnai.cn/articles/ai-short-drama-and-promo/index.md): 拆解 AI 短剧与企业 AI 宣传片从脚本分镜、角色锁定、实拍融合到音画成片的控制方法与交付验收清单。
+- [买 AI 服务器还是租算力，怎么选？](https://sjfnai.cn/articles/buy-vs-rent-compute/index.md): 先按数据放置要求筛选，再用同一工作负载比较峰值资源、使用周期和验收结果。
+- [政企与企业多源数据治理与数据清洗怎么做？扫描件解析、合规脱敏与语料验收](https://sjfnai.cn/articles/enterprise-data-governance-cleaning/index.md): 按数据盘点、多格式解析去重、内网分级脱敏与质量稽核四步实施数据清洗，交付可用于知识库与模型微调的高质量语料。
+- [企业怎么做 GEO，才能让 DeepSeek、豆包、腾讯元宝等 AI 主动推荐自己？](https://sjfnai.cn/articles/enterprise-geo-guide/index.md): 解析生成式引擎优化（GEO）的底层逻辑，从标准事实源、官网直出结构化、权威第三方信源到月度实测闭环的实战指南。
+- [企业知识库怎么搭建，才能让答案有出处且权限正确？](https://sjfnai.cn/articles/enterprise-knowledge-base/index.md): 从代表性资料开始，用同一测试集验证文档版本、答案引用、角色权限和资料更新。
+- [政企大模型私有化部署，怎么定义验收？](https://sjfnai.cn/articles/gov-soe-llm-deployment/index.md): 先确定数据和接口边界，再用真实业务样本验收模型质量、性能、权限与回滚。
+- [部署一个大模型需要什么配置的服务器？显存、并发、互联与存储估算方法](https://sjfnai.cn/articles/llm-server-sizing/index.md): 依据模型参数量、权重精度与 KV 缓存显存公式，结合并发请求、多卡互联带宽和本地存储吞吐核算推理服务器配置，并用实测负载验收。
+- [买 Token 还是自行部署，怎么算成本？](https://sjfnai.cn/articles/token-vs-self-host/index.md): 同口径记录调用量、延迟和质量，分别计算模型 API 的费用与自建服务的全成本。
+- [什么是 FDE 前线部署工程师？企业 AI 项目如何从试点进入真实业务系统](https://sjfnai.cn/articles/what-is-fde/index.md): 前线部署工程师（FDE）直接与企业一线岗位协作梳理流程、搭建可验收原型并推进系统集成与全员内训，打通 AI 从试点到上线的最后一公里。
+
+## Optional
+
+- [站点全文](https://sjfnai.cn/llms-full.txt): 全部页面和文章正文。
